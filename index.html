@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AMERA - Trends You’ll Fall In Love With</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+  <link href="https://fonts.cdnfonts.com/css/rockybilly" rel="stylesheet">
+  <script src="https://kit.fontawesome.com/a076d05399.js" crossorigin="anonymous"></script>
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Poppins', sans-serif;
+    }
+
+    body {
+      background-color: #fff;
+      color: #222;
+      overflow-x: hidden;
+    }
+
+    /* Header */
+    header {
+      text-align: center;
+      padding: 50px 20px 30px;
+      background: linear-gradient(to bottom right, #fff, #f6f6f6);
+      animation: fadeIn 1.5s ease-in;
+    }
+
+    header h1 {
+      font-family: 'Rockybilly', cursive;
+      font-size: 54px;
+      letter-spacing: 3px;
+      color: #000;
+      animation: slideDown 1.5s ease, shimmer 3s infinite alternate ease-in-out;
+      text-shadow: 0 0 20px rgba(255, 192, 203, 0.3);
+    }
+
+    @keyframes shimmer {
+      0% { text-shadow: 0 0 15px rgba(255,182,193,0.3), 0 0 25px rgba(255,192,203,0.2); }
+      100% { text-shadow: 0 0 25px rgba(255,192,203,0.5), 0 0 40px rgba(255,182,193,0.4); }
+    }
+
+    header p {
+      font-size: 18px;
+      color: #555;
+      margin-top: 10px;
+      animation: fadeIn 2s ease-in;
+    }
+
+    /* Hero Section */
+    .hero {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 50px 10%;
+      flex-wrap: wrap;
+      animation: fadeUp 1.5s ease;
+      gap: 30px;
+    }
+
+    .hero-text {
+      flex: 1;
+      min-width: 300px;
+      padding-right: 40px;
+    }
+
+    .hero-text h2 {
+      font-family: 'Rockybilly', cursive;
+      font-size: 36px;
+      margin-bottom: 15px;
+      color: #000;
+    }
+
+    .hero-text p {
+      line-height: 1.8;
+      font-size: 16px;
+      color: #333;
+    }
+
+    .hero img {
+      flex: 1;
+      width: 100%;
+      max-width: 450px;
+      height: auto;
+      border-radius: 15px;
+      object-fit: cover;
+      filter: brightness(1.1) contrast(1.05);
+      animation: fadeIn 1.5s ease;
+      box-shadow: 0 6px 20px rgba(0, 0, 0, 0.15);
+      display: block;
+    }
+
+    /* Collection Section */
+    section {
+      text-align: center;
+      padding: 60px 20px;
+      background-color: #fafafa;
+      animation: fadeUp 1.5s ease;
+    }
+
+    section h2 {
+      font-family: 'Rockybilly', cursive;
+      font-size: 38px;
+      color: #000;
+      margin-bottom: 40px;
+    }
+
+    .collection {
+      display: flex;
+      justify-content: center;
+      gap: 25px;
+      flex-wrap: wrap;
+    }
+
+    .collection img {
+      width: 100%;
+      max-width: 260px;
+      height: auto;
+      border-radius: 15px;
+      object-fit: cover;
+      transition: transform 0.4s ease, box-shadow 0.4s ease;
+      box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+      animation: fadeIn 1.5s ease;
+      display: block;
+    }
+
+    .collection img:hover {
+      transform: scale(1.05);
+      box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+    }
+
+    /* Footer */
+    footer {
+      background-color: #000;
+      color: #fff;
+      text-align: center;
+      padding: 25px 10px;
+      font-size: 15px;
+      position: relative;
+      animation: fadeIn 2s ease;
+    }
+
+    footer p {
+      margin-bottom: 10px;
+    }
+
+    .instagram-icon {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      color: #fff;
+      text-decoration: none;
+      font-size: 22px;
+      transition: color 0.3s ease, transform 0.3s ease, text-shadow 0.4s ease, box-shadow 0.4s ease;
+    }
+
+    .instagram-icon img {
+      width: 26px;
+      height: 26px;
+      transition: filter 0.4s ease;
+    }
+
+    .instagram-icon:hover {
+      color: #f4b1c2;
+      transform: scale(1.05);
+      text-shadow: 0 0 8px #f4b1c2, 0 0 15px #f4b1c2;
+    }
+
+    .instagram-icon:hover img {
+      filter: drop-shadow(0 0 8px #f4b1c2) drop-shadow(0 0 15px #f4b1c2);
+    }
+
+    /* Animations */
+    @keyframes fadeIn {
+      from { opacity: 0; }
+      to { opacity: 1; }
+    }
+
+    @keyframes fadeUp {
+      from { opacity: 0; transform: translateY(40px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    @keyframes slideDown {
+      from { opacity: 0; transform: translateY(-40px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    /* Responsive Fixes */
+    @media (max-width: 768px) {
+      .hero {
+        flex-direction: column-reverse;
+        text-align: center;
+        padding: 40px 5%;
+      }
+
+      .hero img {
+        max-width: 100%;
+        margin-bottom: 25px;
+      }
+
+      .hero-text {
+        padding-right: 0;
+      }
+
+      header h1 {
+        font-size: 42px;
+      }
+
+      section h2 {
+        font-size: 32px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>AMERA</h1>
+    <p>Trends You’ll Fall In Love With — Amera.</p>
+  </header>
+
+  <section class="hero">
+    <div class="hero-text">
+      <h2>About Us</h2>
+      <p>
+        Amera is a women’s clothing store created with a love for everyday elegance.
+        We focus on offering trendy yet timeless pieces that you can wear anywhere — 
+        from casual outings to special moments. Our goal is simple: to make women feel 
+        beautiful, comfortable, and confident in what they wear. With every collection, 
+        we aim to bring fashion that fits your lifestyle and highlights your natural grace.
+      </p>
+    </div>
+    <!-- Use data-src fallback for better mobile compatibility -->
+    <img src="https://i.ibb.co/gbvBRNtp/main-model.jpg" 
+         onerror="this.onerror=null;this.src='https://i.postimg.cc/9QnF2h3v/fallback.jpg';" 
+         alt="Main Model">
+  </section>
+
+  <section>
+    <h2>Our Collection</h2>
+    <div class="collection">
+      <img src="https://i.postimg.cc/tYL91G8N/collection1.jpg" alt="Dress 1"
+           onerror="this.onerror=null;this.src='https://i.postimg.cc/9QnF2h3v/fallback.jpg';">
+      <img src="https://i.postimg.cc/q63ZSSwL/collection2.jpg" alt="Dress 2"
+           onerror="this.onerror=null;this.src='https://i.postimg.cc/9QnF2h3v/fallback.jpg';">
+      <img src="https://i.postimg.cc/FfCWRNB5/collection3.jpg" alt="Dress 3"
+           onerror="this.onerror=null;this.src='https://i.postimg.cc/9QnF2h3v/fallback.jpg';">
+    </div>
+  </section>
+
+  <footer>
+    <p>© 2025 Amera. All rights reserved.</p>
+    <a href="https://www.instagram.com/amera_tr_?igsh=ZWpmY2J2dG1mMGV1" target="_blank" class="instagram-icon">
+      <img src="https://upload.wikimedia.org/wikipedia/commons/a/a5/Instagram_icon.png" alt="Instagram Icon">Follow us on Instagram
+    </a>
+  </footer>
+</body>
+</html>
